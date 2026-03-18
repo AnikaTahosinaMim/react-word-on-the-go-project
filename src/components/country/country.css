@@ -1,0 +1,18 @@
+.country {
+  border: 2px solid rgb(253, 132, 132);
+  border-radius: 5px;
+  padding: 5px;
+}
+.btn {
+  padding:8px;
+  border-radius: 8px;
+  background-color: black;
+  color: white;
+  border: 1px solid white;
+}
+.btn-visited{
+    background-color: white;
+    color: black;
+    border: black;
+    border: 2px solid black;
+}

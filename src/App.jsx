@@ -1,10 +1,16 @@
+import { Suspense } from "react";
 import "./App.css";
-import Country from "./components/country/country";
+import Countries from "./components/countries/Countries";
+const loaddataCountry = fetch(
+  "https://openapi.programming-hero.com/api/all",
+).then((res) => res.json());
 
 function App() {
   return (
     <>
-      <Country></Country>
+      <Suspense fallback={<p>travaling......</p>}>
+        <Countries loaddataCountry={loaddataCountry}></Countries>
+      </Suspense>
     </>
   );
 }
